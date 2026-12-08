@@ -8,3 +8,6 @@ export { DocumentItem } from "@/models/Document";
 export { PageSection } from "@/models/PageSection";
 export { Enquiry } from "@/models/Enquiry";
 export { BrochureResponse } from "@/models/BrochureResponse";
+export { SeoSettings } from "@/models/SeoSettings";
+export { GscReport } from "@/models/GscReport";
+export { OutreachEntry } from "@/models/OutreachEntry";

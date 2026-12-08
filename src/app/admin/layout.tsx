@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AdminShell } from "@/components/admin/AdminShell";
 import "@/styles/admin.css";
+import "@/styles/admin-seo.css";
 
 export const metadata: Metadata = {
   title: "Madhavam Admin",

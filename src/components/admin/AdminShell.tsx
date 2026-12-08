@@ -5,16 +5,28 @@ import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { LogoutButton } from "@/components/admin/LogoutButton";
 
-const NAV = [
-  { href: "/admin", label: "Dashboard", exact: true },
-  { href: "/admin/settings", label: "Settings" },
-  { href: "/admin/plots", label: "Plots" },
-  { href: "/admin/gallery", label: "Gallery" },
-  { href: "/admin/faqs", label: "FAQs" },
-  { href: "/admin/documents", label: "Documents" },
-  { href: "/admin/sections", label: "Sections" },
-  { href: "/admin/enquiries", label: "Enquiries" },
-  { href: "/admin/form-responses", label: "Form responses" },
+const NAV_GROUPS = [
+  {
+    label: "Site",
+    items: [
+      { href: "/admin", label: "Dashboard", exact: true },
+      { href: "/admin/settings", label: "Settings" },
+      { href: "/admin/plots", label: "Plots" },
+      { href: "/admin/gallery", label: "Gallery" },
+      { href: "/admin/faqs", label: "FAQs" },
+      { href: "/admin/documents", label: "Documents" },
+      { href: "/admin/sections", label: "Sections" },
+      { href: "/admin/enquiries", label: "Enquiries" },
+      { href: "/admin/form-responses", label: "Form responses" },
+    ],
+  },
+  {
+    label: "SEO",
+    items: [
+      { href: "/admin/seo", label: "SEO dashboard" },
+      { href: "/admin/seo-management", label: "SEO management" },
+    ],
+  },
 ] as const;
 
 function isActive(pathname: string, href: string, exact?: boolean) {
@@ -89,19 +101,24 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
       <aside id={navId} className="admin-sidebar" aria-label="Admin navigation">
         <div className="admin-sidebar-brand">Madhavam Admin</div>
         <nav className="admin-nav">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className={`admin-nav-link${
-                isActive(pathname, item.href, "exact" in item && item.exact)
-                  ? " is-active"
-                  : ""
-              }`}
-              onClick={() => setOpen(false)}
-            >
-              {item.label}
-            </Link>
+          {NAV_GROUPS.map((group) => (
+            <div key={group.label} className="admin-nav-group">
+              <p className="admin-nav-label">{group.label}</p>
+              {group.items.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`admin-nav-link${
+                    isActive(pathname, item.href, "exact" in item && item.exact)
+                      ? " is-active"
+                      : ""
+                  }`}
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
           ))}
         </nav>
         <div className="admin-sidebar-footer">

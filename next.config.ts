@@ -40,6 +40,10 @@ if (isProd) {
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  serverExternalPackages: ["exceljs", "pdf-lib"],
+  experimental: {
+    agentUpgrade: "security",
+  },
   async headers() {
     return [
       {

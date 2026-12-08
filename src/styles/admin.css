@@ -13,6 +13,20 @@
   --admin-danger: #b42318;
   --admin-danger-soft: #fef3f2;
   --admin-ok: #067647;
+  --seo-clicks: #0e4a32;
+  --seo-impressions: #c6a35a;
+  --seo-ctr: #0f766e;
+  --seo-position: #8b1e1e;
+  --seo-navy: #1f3a5f;
+  --seo-terracotta: #c2410c;
+  --seo-violet: #6d28d9;
+  --seo-good: #067647;
+  --seo-warn: #b54708;
+  --seo-bad: #b42318;
+  --seo-info: #1d4ed8;
+  --seo-gold: #c6a35a;
+  --seo-cream: #f3eee4;
+  --seo-ink: #1c2a22;
   --admin-sidebar-w: 252px;
   --admin-radius: 10px;
   --admin-shadow: 0 1px 2px rgba(16, 24, 40, 0.04),
@@ -195,8 +209,27 @@
   color: #fff;
 }
 
+.admin-nav-group {
+  margin-top: 0.85rem;
+}
+
+.admin-nav-group:first-child {
+  margin-top: 0;
+}
+
+.admin-nav-label {
+  margin: 0;
+  padding: 0.35rem 0.8rem 0.2rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(198, 163, 90, 0.9);
+}
+
 .admin-nav-link.is-active {
-  background: rgba(255, 255, 255, 0.16);
+  background: rgba(198, 163, 90, 0.18);
+  box-shadow: inset 3px 0 0 #c6a35a;
   color: #fff;
   font-weight: 600;
 }
@@ -259,7 +292,10 @@
 }
 
 .admin-page-title {
-  font-size: 1.55rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   margin-bottom: 0.25rem;
 }
 

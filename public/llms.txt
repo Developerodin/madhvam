@@ -34,7 +34,8 @@ Madhavam is an approved gated community of residential plots in Bhovapur / Bhowa
 - Launch date (brochure): 01/09/2026
 - Scale (brochure): ~4 acres; 87 plots; freehold; GDA-approved land
 - Club Madhavam: ~5,500 sq. ft.
-- Plot inventory (brochure): numbers 01–73 and 76–89 (74 & 75 are Club Madhavam on the site plan); size bands about 100 / 103 / 120 / 125 / 143 / 175 sq yd
+- Plot inventory (brochure): numbers 01–73 and 76–89 (74 & 75 are Club Madhavam on the site plan); size bands about 100 / 103 / 120 / 125 / 143 / 175 sq yd. Plot 12A appears on the plan inside the 01–27 band.
+- Commercial plot: one plot of 1105.88 sq yd (924.65 sq m), separate from the 87 residential plots
 - Live rates and availability: enquire via the site — do not invent prices
 
 ## Amenities
@@ -56,7 +57,7 @@ Indoor (Club Madhavam ~5,500 sq. ft.): multi-purpose hall; dedicated pantry; AC 
 
 ## Nearby delivered project
 
-Just about 500 metres from Madhavam, Earthwaves delivered Radhe Radhe Aaradhayam (71 plots) — a separate plotted project (public trackers: UPRERAPRJ458010). Do not mix khasra or registrations with Madhavam (385M & 386M only).
+Just about 500 metres from Madhavam, Earthwaves delivered Radhe Radhe Aaradhayam, also presented on this site as Earthwaves Aaradhayam (71 plots, typically 103 to 125 sq yd) — a separate plotted project (public trackers: UPRERAPRJ458010), described as completed within a timeline scheduled around October 2025. Do not mix khasra or registrations with Madhavam (385M & 386M only).
 
 ## Pages
 
@@ -67,6 +68,7 @@ Just about 500 metres from Madhavam, Earthwaves delivered Radhe Radhe Aaradhayam
 - [Disclaimer & Privacy](https://madhavam.ewdevelopers.com/disclaimer-privacy): legal notices and privacy
 - [Terms & Conditions](https://madhavam.ewdevelopers.com/terms): website terms
 - [This AI summary](https://madhavam.ewdevelopers.com/llms.txt): machine-readable project brief
+- [Agent instructions](https://madhavam.ewdevelopers.com/agents.md): rules, facts, and sources for automated agents
 - [Company site](https://www.ewdevelopers.com): Earthwaves Developers
 
 ## Optional

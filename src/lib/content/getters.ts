@@ -133,6 +133,7 @@ export function toPublicPlotsPayload(
     bands: rawBands,
     costCalculator: rawCalc,
     plots: rawPlots,
+    commercial: rawCommercial,
     ...rest
   } = source;
 
@@ -178,11 +179,23 @@ export function toPublicPlotsPayload(
       })
     : [];
 
+  let commercial: Record<string, unknown> | undefined;
+  if (rawCommercial && typeof rawCommercial === "object") {
+    const {
+      ratePerSqYd: _rate,
+      amountMonth: _amount,
+      totalPrice: _total,
+      ...commercialRest
+    } = rawCommercial as Record<string, unknown>;
+    commercial = commercialRest;
+  }
+
   return toPlain({
     ...rest,
     ...(pricing ? { pricing } : {}),
     ...(bands !== undefined ? { bands } : {}),
     ...(costCalculator ? { costCalculator } : {}),
+    ...(commercial ? { commercial } : {}),
     plots,
   }) as PlotsPayload;
 }

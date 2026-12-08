@@ -16,6 +16,9 @@ import {
   DocumentItem,
   PageSection,
   Enquiry,
+  SeoSettings,
+  GscReport,
+  OutreachEntry,
 } from "@/models";
 
 export async function seedTestDb() {
@@ -30,6 +33,9 @@ export async function seedTestDb() {
     DocumentItem.deleteMany({}),
     PageSection.deleteMany({}),
     Enquiry.deleteMany({}),
+    SeoSettings.deleteMany({}),
+    GscReport.deleteMany({}),
+    OutreachEntry.deleteMany({}),
   ]);
 
   const email = process.env.ADMIN_EMAIL!;
